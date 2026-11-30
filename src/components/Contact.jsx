@@ -6,8 +6,8 @@ const contacts = [
   {
     icon: "phone",
     label: "Téléphone",
-    value: "07 68 65 87 88",
-    href: "tel:+33768658788",
+    value: "06 31 03 27 81",
+    href: "tel:+33631032781",
     cta: "Appeler",
   },
   {

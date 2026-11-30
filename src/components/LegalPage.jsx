@@ -43,7 +43,7 @@ export default function LegalPage() {
             {/* <li>Numéro d&apos;agrément Jeunesse et Sports : [numéro]</li> */}
             <li>Directeur de la publication : Riad Mendi</li>
             <li>
-              Téléphone : <a href="tel:+33768658788">07 68 65 87 88</a>
+              Téléphone : <a href="tel:+33631032781">06 31 03 27 81</a>
             </li>
             <li>
               E-mail :{" "}

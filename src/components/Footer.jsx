@@ -77,7 +77,7 @@ export default function Footer() {
           <h3>Contact</h3>
           <ul>
             <li>
-              <a href="tel:+33768658788">07 68 65 87 88</a>
+              <a href="tel:+33631032781">06 31 03 27 81</a>
             </li>
             <li>
               <a href="mailto:contact@horizons-loisirs.fr">
